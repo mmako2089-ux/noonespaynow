@@ -7,10 +7,11 @@
     "start": "node app.js"
   },
   "dependencies": {
-    "express": "^4.17.1",
     "cors": "^2.8.5",
-    "path": "^0.12.7",
-    "fs": "0.0.1-security"
+    "express": "^4.17.1",
+    "fs": "0.0.1-security",
+    "mongoose": "^8.18.1",
+    "path": "^0.12.7"
   },
   "engines": {
     "node": "16.x"
